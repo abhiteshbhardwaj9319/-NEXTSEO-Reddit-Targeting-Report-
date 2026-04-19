@@ -1,0 +1,16 @@
+{
+  "name": "reddit-targeting-scout",
+  "version": "1.0.0",
+  "description": "Reddit Targeting Scout Challenge",
+  "main": "src/redditScout.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverage": false
+  },
+  "devDependencies": {
+    "jest": "^29.5.0"
+  }
+}
